@@ -1,0 +1,2210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khushi Sunshine Clinic by Dr. Abnish Kumar — Trusted pediatrician and child health specialist in Wadala East, Antop Hill, Mumbai. Book appointment: 077000 47155">
+    <meta name="keywords" content="child doctor Wadala, pediatrician Antop Hill Mumbai, best child specialist Mumbai, baby doctor Wadala East, Dr Abnish Kumar">
+    <title>Khushi Sunshine Clinic | Best Child Doctor in Wadala, Antop Hill Mumbai | Dr. Abnish Kumar</title>
+    
+    <!-- Google Fonts Import: Nunito (headings) & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS Stylesheet -->
+    <style>
+        /* CSS Variables - Warm & Friendly Sunrise Palette */
+        :root {
+            --primary: #FFD166;         /* Sunrise Yellow */
+            --primary-dark: #F4A261;
+            --primary-light: #FFF8E7;
+            --secondary: #AEE6F0;       /* Sky Blue */
+            --secondary-light: #F0FAFC;
+            --navy: #1A2E4A;            /* Deep Navy */
+            --navy-light: #2C4362;
+            --navy-dark: #0D1B2A;
+            --bg-white: #FFFFFF;
+            --bg-light: #FFFDF9;        /* Soft pale yellow background */
+            --text-main: #1A2E4A;
+            --text-muted: #576F8E;
+            --border-color: rgba(26, 46, 74, 0.08);
+            --success: #25D366;
+            --success-dark: #128C7E;
+            --error: #E53935;
+            
+            --font-headings: 'Nunito', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --shadow-sm: 0 4px 12px rgba(26, 46, 74, 0.03);
+            --shadow-md: 0 10px 24px rgba(26, 46, 74, 0.06);
+            --shadow-lg: 0 20px 40px rgba(26, 46, 74, 0.1);
+            --shadow-yellow: 0 16px 32px rgba(255, 209, 102, 0.25);
+            
+            --border-radius-sm: 8px;
+            --border-radius-md: 16px;
+            --border-radius-lg: 24px;
+        }
+
+        /* Resets */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-main);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.2;
+        }
+
+        p {
+            font-weight: 400;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Layout & Containers */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-padding {
+            padding: 5.5rem 0;
+        }
+
+        /* Common Section Headings */
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            margin-bottom: 0.75rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.75rem;
+            color: var(--navy);
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 4px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            margin-top: 0.5rem;
+        }
+
+        /* Buttons & CTAs */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.8rem 1.8rem;
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 1rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 10px rgba(26, 46, 74, 0.05);
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--navy);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-yellow);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--navy);
+        }
+
+        .btn-secondary:hover {
+            background-color: #92d4df;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(174, 230, 240, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--navy);
+            color: var(--navy);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 1: STICKY NAVIGATION BAR                              */
+        /* ------------------------------------------------------------- */
+        .header-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.9);
+            border-bottom: 1px solid rgba(26, 46, 74, 0.05);
+            transition: var(--transition);
+        }
+
+        .header-nav.scrolled {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.2rem 0;
+            transition: var(--transition);
+        }
+
+        .header-nav.scrolled .nav-wrapper {
+            padding: 0.8rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--navy);
+            font-family: var(--font-headings);
+        }
+
+        .logo span.emoji {
+            font-size: 1.5rem;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--navy-light);
+            font-size: 0.95rem;
+            position: relative;
+            padding: 0.25rem 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--navy);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Active highlight styling */
+        .nav-link.active {
+            color: var(--navy);
+            font-weight: 800;
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+            background-color: var(--primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn-nav-call {
+            padding: 0.5rem 1.25rem;
+            font-size: 0.9rem;
+            border-radius: 20px;
+        }
+
+        /* Hamburger Menu Icon */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.25rem;
+            z-index: 1100;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--navy);
+            margin: 5px 0;
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        .nav-toggle.active span:nth-child(1) {
+            transform: rotate(-45deg) translate(-5px, 6px);
+        }
+
+        .nav-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.active span:nth-child(3) {
+            transform: rotate(45deg) translate(-5px, -6px);
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 2: HERO SECTION                                       */
+        /* ------------------------------------------------------------- */
+        .hero-section {
+            background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-light) 100%);
+            padding: 9rem 0 5.5rem 0;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Floating CSS Circles - Decorative only */
+        .floating-circle {
+            position: absolute;
+            border-radius: 50%;
+            z-index: 0;
+            filter: blur(50px);
+            -webkit-filter: blur(50px);
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .circle-1 {
+            width: 260px;
+            height: 260px;
+            background-color: rgba(174, 230, 240, 0.4); /* Sky blue tint */
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .circle-2 {
+            width: 320px;
+            height: 320px;
+            background-color: rgba(255, 209, 102, 0.25); /* Yellow tint */
+            bottom: 10%;
+            right: 5%;
+            animation-delay: 2s;
+        }
+
+        .circle-3 {
+            width: 160px;
+            height: 160px;
+            background-color: rgba(174, 230, 240, 0.25);
+            top: 40%;
+            right: 40%;
+            animation-delay: 4s;
+        }
+
+        .hero-wrapper {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 820px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--navy);
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-subtitle-hn {
+            font-size: 1.6rem;
+            font-style: italic;
+            font-weight: 700;
+            color: var(--navy-light);
+            font-family: var(--font-headings);
+            margin-top: -0.5rem;
+        }
+
+        .hero-tagline {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.25rem;
+            margin-top: 0.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .hero-actions .btn {
+            min-width: 190px;
+        }
+
+        /* Rating Badge */
+        .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--bg-white);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            width: fit-content;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            margin-top: 1rem;
+        }
+
+        .rating-stars {
+            display: flex;
+            color: #FFB300;
+            font-size: 1.1rem;
+            gap: 2px;
+        }
+
+        .rating-text {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--navy);
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 3: ABOUT DR. ABNISH KUMAR                             */
+        /* ------------------------------------------------------------- */
+        .about-section {
+            background-color: var(--bg-white);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 4.5rem;
+            align-items: center;
+        }
+
+        /* Photo Cards Frame & Initials Fallback */
+        .about-photo-area {
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .doctor-card-frame {
+            background-color: var(--bg-white);
+            padding: 1rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-yellow);
+            border: 1px solid rgba(255, 209, 102, 0.3);
+            width: 100%;
+            max-width: 360px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .doctor-card-frame img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: calc(var(--border-radius-lg) - 8px);
+        }
+
+        /* Initials Fallback Styling */
+        .doctor-fallback {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2.5rem;
+            background-color: var(--primary-light);
+            border: 3px dashed var(--primary);
+            border-radius: var(--border-radius-lg);
+            width: 100%;
+            max-width: 360px;
+            height: 380px;
+            box-shadow: var(--shadow-md);
+            box-sizing: border-box;
+        }
+
+        .initials-circle {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: var(--navy);
+            font-family: var(--font-headings);
+            font-size: 3.5rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-yellow);
+        }
+
+        .doctor-fallback h3 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .doc-section-title {
+            font-size: 2.5rem;
+            color: var(--navy);
+            font-family: var(--font-headings);
+            font-weight: 800;
+        }
+
+        .doc-specialty {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy-light);
+            margin-top: -0.5rem;
+        }
+
+        .doc-bio {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.75;
+        }
+
+        /* Stats Blocks */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-box {
+            background-color: var(--secondary-light);
+            border: 1px solid rgba(174, 230, 240, 0.4);
+            padding: 1.2rem 1rem;
+            border-radius: var(--border-radius-md);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .stat-box:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            background-color: var(--bg-white);
+            border-color: var(--secondary);
+        }
+
+        .stat-val {
+            font-family: var(--font-headings);
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--navy);
+            display: block;
+        }
+
+        .stat-lbl {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* Testimonial Pull Quote */
+        .pull-quote {
+            background-color: var(--primary-light);
+            border-left: 5px solid var(--primary);
+            padding: 1.25rem 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin-top: 1.5rem;
+            position: relative;
+        }
+
+        .pull-quote p {
+            font-size: 0.95rem;
+            font-style: italic;
+            color: var(--navy-light);
+            line-height: 1.6;
+            margin-bottom: 0.5rem;
+        }
+
+        .pull-quote span.author {
+            display: block;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: var(--navy);
+            text-align: right;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 4: OUR SPECIALIST CARE                                */
+        /* ------------------------------------------------------------- */
+        .specialist-section {
+            background-color: var(--bg-light);
+        }
+
+        .specialist-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.75rem;
+        }
+
+        .specialist-card {
+            background-color: var(--bg-white);
+            border-radius: var(--border-radius-md);
+            border: 1px solid var(--border-color);
+            border-top: 3.5px solid var(--primary); /* Sunrise Yellow top border */
+            padding: 2.2rem 1.5rem;
+            text-align: center;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .specialist-card:hover {
+            transform: translateY(-4px); /* Hover lift */
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary);
+        }
+
+        .specialist-icon {
+            font-size: 2.25rem;
+            margin-bottom: 0.25rem;
+            transition: var(--transition);
+        }
+
+        .specialist-card:hover .specialist-icon {
+            transform: scale(1.15) rotate(4deg);
+        }
+
+        .specialist-title {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--navy);
+        }
+
+        .specialist-desc {
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 5: CLINIC PHOTO GALLERY STRIP                         */
+        /* ------------------------------------------------------------- */
+        .gallery-section {
+            background-color: var(--bg-white);
+        }
+
+        .gallery-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+            margin-top: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            height: 260px;
+            transition: var(--transition);
+            background-color: var(--primary-light);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08); /* Hover zoom */
+        }
+
+        /* Fallback Placeholder Strip Card */
+        .gallery-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-light);
+            border: 2.5px dashed var(--primary);
+            border-radius: var(--border-radius-md);
+            height: 100%;
+            width: 100%;
+            padding: 1.5rem;
+            text-align: center;
+            box-sizing: border-box;
+            transition: var(--transition);
+        }
+
+        .gallery-placeholder:hover {
+            background-color: #fff4db;
+        }
+
+        .gallery-placeholder .icon {
+            font-size: 3rem;
+            margin-bottom: 0.75rem;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .gallery-placeholder p {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 1.05rem;
+        }
+
+        /* Overlay Badge */
+        .maps-overlay-badge {
+            position: absolute;
+            bottom: 1.25rem;
+            right: 1.25rem;
+            background-color: var(--navy);
+            color: var(--bg-white);
+            padding: 0.55rem 1.15rem;
+            border-radius: 50px;
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 0.85rem;
+            box-shadow: var(--shadow-lg);
+            z-index: 10;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .maps-overlay-badge:hover {
+            background-color: var(--primary);
+            color: var(--navy);
+            transform: translateY(-2px);
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 6: WHY PARENTS TRUST US                               */
+        /* ------------------------------------------------------------- */
+        .why-section {
+            background-color: var(--secondary-light);
+            background-image: radial-gradient(circle at 10% 20%, rgba(255, 209, 102, 0.12) 0%, rgba(255,255,255,0) 80%);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.75rem;
+        }
+
+        .why-card {
+            background-color: var(--bg-white);
+            border-radius: var(--border-radius-md);
+            padding: 2.2rem 1.75rem;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            text-align: left;
+            border-top: 4px solid var(--primary);
+        }
+
+        .why-card:nth-child(even) {
+            border-top-color: var(--secondary);
+        }
+
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .why-icon {
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .why-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .why-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 7: REAL PATIENT REVIEWS                               */
+        /* ------------------------------------------------------------- */
+        .reviews-section {
+            background-color: var(--bg-white);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .review-card {
+            background-color: var(--bg-white);
+            border-radius: var(--border-radius-md);
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .star-row {
+            color: #FFB300;
+            font-size: 1.15rem;
+            margin-bottom: 1.25rem;
+            display: flex;
+            gap: 2px;
+        }
+
+        .review-text {
+            font-size: 0.98rem;
+            color: var(--navy-light);
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-author {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--navy);
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .author-loc {
+            font-weight: 500;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 8: CLINIC TIMINGS                                     */
+        /* ------------------------------------------------------------- */
+        .timings-section {
+            background-color: var(--bg-light);
+        }
+
+        .timings-wrapper {
+            max-width: 660px;
+            margin: 0 auto;
+        }
+
+        .timings-card {
+            background-color: var(--bg-white);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+            padding: 3rem 2.5rem;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timings-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+
+        .timings-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+        }
+
+        .timings-table th, .timings-table td {
+            padding: 1.1rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .timings-table th {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 1.05rem;
+            background-color: var(--primary-light);
+        }
+
+        .timings-table td {
+            font-size: 1rem;
+            color: var(--navy-light);
+        }
+
+        .timings-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .timings-table .day-col {
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .timings-table .time-col {
+            font-weight: 600;
+        }
+
+        .timings-table .closed-badge {
+            color: var(--error);
+            font-weight: 700;
+            background-color: rgba(229, 57, 53, 0.08);
+            padding: 0.2rem 0.65rem;
+            border-radius: 20px;
+            display: inline-block;
+            font-size: 0.85rem;
+        }
+
+        .alert-box {
+            background-color: #FFFDE7;
+            border-left: 4.5px solid var(--primary);
+            padding: 1.2rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            font-weight: 600;
+            color: #5D4037;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .alert-box span.icon {
+            font-size: 1.4rem;
+        }
+
+        .timings-actions {
+            text-align: center;
+        }
+
+        .timings-actions .btn {
+            font-size: 1.05rem;
+            padding: 0.9rem 2.5rem;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 9: CONTACT + MAP                                      */
+        /* ------------------------------------------------------------- */
+        .contact-section {
+            background-color: var(--bg-white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-info-area {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-details-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .contact-block {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .contact-icon-frame {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background-color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--navy);
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 209, 102, 0.3);
+        }
+
+        .contact-block-text {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .contact-block-label {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--navy);
+        }
+
+        .contact-block-val {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .contact-block-val a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+
+        .contact-actions-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--success);
+            color: var(--bg-white);
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2);
+            font-size: 1.05rem;
+            padding: 0.85rem 2rem;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--success-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
+        }
+
+        .btn-whatsapp svg {
+            width: 22px;
+            height: 22px;
+            fill: #FFF;
+        }
+
+        /* Map Iframe Column */
+        .map-frame-wrapper {
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+            height: 380px;
+        }
+
+        .map-frame-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SECTION 10: FOOTER                                            */
+        /* ------------------------------------------------------------- */
+        .footer-main {
+            background-color: var(--navy-dark);
+            color: var(--bg-white);
+            padding: 5rem 0 2rem 0;
+            border-top: 5px solid var(--primary);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 0.85fr 0.85fr;
+            gap: 4.5rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            font-family: var(--font-headings);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-tagline {
+            font-size: 0.95rem;
+            color: #A0AEC0;
+            line-height: 1.6;
+        }
+
+        .footer-col-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .footer-col-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 35px;
+            height: 3px;
+            background-color: var(--secondary);
+            border-radius: 1.5px;
+        }
+
+        .footer-links-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-links-list a {
+            color: #A0AEC0;
+            font-size: 0.9rem;
+        }
+
+        .footer-links-list a:hover {
+            color: var(--primary);
+            padding-left: 4px;
+        }
+
+        .footer-contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            color: #A0AEC0;
+            font-size: 0.9rem;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .footer-contact-item span.icon {
+            color: var(--primary);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .footer-contact-item a:hover {
+            color: var(--primary);
+        }
+
+        /* Copyright footer bottom bar */
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        .footer-copy-text {
+            font-size: 0.85rem;
+            color: #718096;
+        }
+
+        /* ------------------------------------------------------------- */
+        /* FLOATING WHATSAPP BUTTON                                      */
+        /* ------------------------------------------------------------- */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 999;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background-color: var(--success);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: var(--transition);
+            animation: pulseWhatsApp 2s infinite;
+        }
+
+        .floating-whatsapp:hover {
+            background-color: var(--success-dark);
+            transform: scale(1.08);
+        }
+
+        .floating-whatsapp svg {
+            width: 30px;
+            height: 30px;
+            fill: #FFF;
+        }
+
+        @keyframes pulseWhatsApp {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+                transform: scale(1);
+            }
+            70% {
+                box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+                transform: scale(1.04);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SCROLL REVEAL ANIMATIONS (Intersection Observer API)          */
+        /* ------------------------------------------------------------- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+            will-change: transform, opacity;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+
+        /* ------------------------------------------------------------- */
+        /* RESPONSIVE LAYOUTS & MEDIA BREAKPOINTS                        */
+        /* ------------------------------------------------------------- */
+        @media (max-width: 1023px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 3.5rem;
+                text-align: center;
+            }
+
+            .doctor-card-frame, .doctor-fallback {
+                margin: 0 auto;
+            }
+
+            .stats-grid {
+                max-width: 480px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .pull-quote {
+                max-width: 580px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .specialist-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .gallery-strip {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.25rem;
+            }
+
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .map-frame-wrapper {
+                height: 350px;
+                order: 2;
+            }
+
+            .contact-info-area {
+                order: 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .section-padding {
+                padding: 4.5rem 0;
+            }
+
+            .section-header h2 {
+                font-size: 1.9rem;
+            }
+
+            /* Toggle Hamburger Menu inside header */
+            .nav-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 75%;
+                max-width: 320px;
+                height: 100vh;
+                background-color: var(--bg-white);
+                flex-direction: column;
+                justify-content: center;
+                gap: 2rem;
+                box-shadow: -10px 0 30px rgba(26,46,74,0.15);
+                transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+                z-index: 1050;
+                padding: 2.5rem;
+            }
+
+            .nav-menu.open {
+                right: 0;
+            }
+
+            .nav-actions {
+                display: none; /* Collapsed on mobile, or customized inside drawer */
+            }
+
+            .nav-menu-call-item {
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            .nav-menu-call-item .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.6rem;
+            }
+
+            .hero-subtitle-hn {
+                font-size: 1.35rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.1rem;
+            }
+
+            .gallery-strip {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                max-width: 450px;
+                margin: 1.5rem auto 0 auto;
+            }
+
+            .gallery-item {
+                height: 240px;
+            }
+
+            .timings-card {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .timings-table th, .timings-table td {
+                padding: 0.9rem 0.65rem;
+                font-size: 0.95rem;
+            }
+
+            .alert-box {
+                font-size: 0.9rem;
+                padding: 1rem 1.2rem;
+            }
+
+            .floating-whatsapp {
+                bottom: 1.5rem;
+                right: 1.5rem;
+                width: 50px;
+                height: 50px;
+            }
+
+            .floating-whatsapp svg {
+                width: 25px;
+                height: 25px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.15rem;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+            }
+
+            /* 2 column grid on mobile for services as requested */
+            .specialist-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.85rem;
+            }
+
+            .specialist-card {
+                padding: 1.5rem 0.85rem;
+                gap: 0.5rem;
+            }
+
+            .specialist-title {
+                font-size: 0.95rem;
+            }
+
+            .specialist-desc {
+                font-size: 0.78rem;
+                line-height: 1.35;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 0.85rem;
+            }
+
+            .doc-section-title {
+                font-size: 2rem;
+            }
+
+            .timings-table {
+                display: block;
+            }
+
+            .timings-table tbody, .timings-table tr, .timings-table td, .timings-table th {
+                display: block;
+                width: 100%;
+            }
+
+            .timings-table tr {
+                margin-bottom: 0.85rem;
+                border-bottom: 1px solid var(--border-color);
+                padding-bottom: 0.5rem;
+            }
+
+            .timings-table td {
+                border-bottom: none;
+                padding: 0.2rem 0;
+            }
+
+            .timings-table th {
+                display: none;
+            }
+
+            .timings-table .day-col {
+                font-size: 0.95rem;
+                margin-bottom: 0.15rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SECTION 1: NAVBAR -->
+    <header class="header-nav" id="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="emoji">☀️</span>
+                    <span>Khushi Sunshine Clinic</span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#specialist" class="nav-link">Services</a></li>
+                    <li><a href="#timings" class="nav-link">Timings</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <!-- Mobile Call Button inside drawer -->
+                    <li class="mobile-only" style="display: none; width: 100%;">
+                        <div class="nav-menu-call-item">
+                            <a href="tel:07700047155" class="btn btn-primary">Book Appointment</a>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="tel:07700047155" class="btn btn-primary btn-nav-call">Book Appointment</a>
+                </div>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 2: HERO -->
+        <section class="hero-section" id="home">
+            <!-- Decorative Floating CSS Circles -->
+            <div class="floating-circle circle-1"></div>
+            <div class="floating-circle circle-2"></div>
+            <div class="floating-circle circle-3"></div>
+            
+            <div class="container">
+                <div class="hero-wrapper reveal">
+                    <h1 class="hero-title">Caring for Your<br>Little Stars</h1>
+                    <p class="hero-subtitle-hn">आपके छोटे सितारों की देखभाल</p>
+                    <p class="hero-tagline">Mumbai's most trusted child specialist at Wadala & Antop Hill — <strong>Dr. Abnish Kumar</strong>.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="tel:07700047155" class="btn btn-primary">📞 Call Now</a>
+                        <a href="https://www.google.com/maps/place/Khushi+Sunshine+Clinic+(+Dr+Abnish+Kumar)/@19.0323503,72.8677319,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c95e936e0249:0x6469bb5658dd9c64!8m2!3d19.0323503!4d72.8677319!16s%2Fg%2F11pz7c3th8?entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">📍 Get Directions</a>
+                    </div>
+                    
+                    <div class="rating-badge">
+                        <div class="rating-stars">⭐⭐⭐⭐&frac12;</div>
+                        <div class="rating-text">⭐ 5.0 · 43 Happy Families on Google</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ABOUT DR. ABNISH KUMAR -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Photo container -->
+                    <div class="about-photo-area reveal">
+                        <!-- Dynamic Doctor Card Frame -->
+                        <div class="doctor-card-frame" id="doctor-card-wrapper" style="display: none;">
+                            <img id="doctor-api-image" src="" alt="Dr. Abnish Kumar - Pediatric Specialist">
+                        </div>
+                        
+                        <!-- Fallback Initials Card if key is missing/fails -->
+                        <div class="doctor-fallback" id="doctor-fallback-card">
+                            <div class="initials-circle">AK</div>
+                            <h3>Dr. Abnish Kumar</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem; font-weight: 600; margin-top: 6px;">Child Health Specialist</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-content reveal delay-1">
+                        <h2 class="doc-section-title">Dr. Abnish Kumar</h2>
+                        <span class="doc-specialty">MBBS, DCH — Child Health Specialist</span>
+                        <p class="doc-bio">
+                            Dr. Abnish Kumar is a dedicated child health specialist serving families of Wadala, Antop Hill and surrounding Mumbai areas. Known for his gentle approach, he treats every child like family — alleviating both the child's discomfort and the parent's anxiety.
+                        </p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-val">500+</span>
+                                <span class="stat-lbl">Patients Treated</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">5.0</span>
+                                <span class="stat-lbl">Google Rating</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">5+ Years</span>
+                                <span class="stat-lbl">Trusted</span>
+                            </div>
+                        </div>
+
+                        <!-- Pull Quote Review -->
+                        <div class="pull-quote">
+                            <p>"He is a family pediatrician — his compassionate nature while treating kids and alleviating parents' anxiety is truly like a family member."</p>
+                            <span class="author">— Real Google Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: OUR SPECIALIST CARE -->
+        <section class="specialist-section section-padding" id="specialist">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Our Specialist Care</h2>
+                    <p>Every child is unique. Dr. Kumar's expertise covers every stage of your child's growth.</p>
+                </div>
+
+                <div class="specialist-grid">
+                    <!-- Card 1 -->
+                    <div class="specialist-card reveal">
+                        <span class="specialist-icon">🍼</span>
+                        <h3 class="specialist-title">Newborn Care</h3>
+                        <p class="specialist-desc">Expert care from day one</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="specialist-card reveal delay-1">
+                        <span class="specialist-icon">💉</span>
+                        <h3 class="specialist-title">Vaccination & Immunization</h3>
+                        <p class="specialist-desc">Complete IAP schedule, always on time</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="specialist-card reveal delay-2">
+                        <span class="specialist-icon">📏</span>
+                        <h3 class="specialist-title">Growth Monitoring</h3>
+                        <p class="specialist-desc">Height, weight and milestone tracking</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="specialist-card reveal delay-3">
+                        <span class="specialist-icon">🤒</span>
+                        <h3 class="specialist-title">Fever & Illness</h3>
+                        <p class="specialist-desc">Quick diagnosis, gentle treatment</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="specialist-card reveal">
+                        <span class="specialist-icon">🥦</span>
+                        <h3 class="specialist-title">Nutrition Counseling</h3>
+                        <p class="specialist-desc">Personalized diet advice for healthy growth</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="specialist-card reveal delay-1">
+                        <span class="specialist-icon">🫁</span>
+                        <h3 class="specialist-title">Respiratory Care</h3>
+                        <p class="specialist-desc">Cough, cold, asthma and breathing issues</p>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="specialist-card reveal delay-2">
+                        <span class="specialist-icon">🧠</span>
+                        <h3 class="specialist-title">Developmental Assessment</h3>
+                        <p class="specialist-desc">Early detection for a bright future</p>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="specialist-card reveal delay-3">
+                        <span class="specialist-icon">🏥</span>
+                        <h3 class="specialist-title">Well-baby Checkups</h3>
+                        <p class="specialist-desc">Routine wellness at every stage</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CLINIC PHOTO GALLERY STRIP -->
+        <section class="gallery-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>A Warm, Welcoming Clinic</h2>
+                    <p>Take a virtual tour of our modern and child-friendly clinic spaces.</p>
+                </div>
+
+                <!-- Gallery container grid -->
+                <div class="gallery-strip" id="gallery-strip-container">
+                    <!-- Fallback placeholders initially visible; will be overwritten if API succeeds -->
+                    <!-- Photo 1 Placeholder -->
+                    <div class="gallery-item reveal">
+                        <div class="gallery-placeholder">
+                            <span class="icon">☀️</span>
+                            <p>Khushi Sunshine Clinic</p>
+                        </div>
+                    </div>
+                    <!-- Photo 2 Placeholder -->
+                    <div class="gallery-item reveal delay-1">
+                        <div class="gallery-placeholder">
+                            <span class="icon">☀️</span>
+                            <p>Premium Medical Care</p>
+                        </div>
+                    </div>
+                    <!-- Photo 3 Placeholder (Contains map badge) -->
+                    <div class="gallery-item reveal delay-2">
+                        <div class="gallery-placeholder">
+                            <span class="icon">☀️</span>
+                            <p>Wadala East, Mumbai</p>
+                        </div>
+                        <a href="https://maps.google.com/?cid=ChIJSQJuk17J5zsRZJzdWFa7aWQ" target="_blank" rel="noopener noreferrer" class="maps-overlay-badge">📍 View on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: WHY PARENTS TRUST US -->
+        <section class="why-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Why Parents Trust Us</h2>
+                    <p>We are dedicated to keeping your children safe, comfortable, and healthy.</p>
+                </div>
+
+                <div class="why-grid">
+                    <!-- Feature 1 -->
+                    <div class="why-card reveal">
+                        <span class="why-icon">⭐</span>
+                        <h3 class="why-title">5-Star Rated</h3>
+                        <p class="why-desc">43 families gave us 5 stars on Google</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="why-card reveal delay-1">
+                        <span class="why-icon">👶</span>
+                        <h3 class="why-title">Child-Friendly Clinic</h3>
+                        <p class="why-desc">Designed to make children feel safe and calm</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="why-card reveal delay-2">
+                        <span class="why-icon">📍</span>
+                        <h3 class="why-title">Easy to Reach</h3>
+                        <p class="why-desc">Conveniently in Wadala East, Antop Hill</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="why-card reveal delay-3">
+                        <span class="why-icon">❤️</span>
+                        <h3 class="why-title">Affordable Care</h3>
+                        <p class="why-desc">Quality care every neighborhood family can access</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: REAL PATIENT REVIEWS -->
+        <section class="reviews-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>What Parents Say</h2>
+                    <p>Read real experiences and reviews left on our Google Business profile.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Review 1 -->
+                    <div class="review-card reveal">
+                        <div>
+                            <div class="star-row">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"Dr. Abnish is a children's specialist and he treats children very well. Every time he picks up my call. This type of doctor I have never seen in my life."</p>
+                        </div>
+                        <div class="review-author">
+                            <span>Railway Employee</span>
+                            <span class="author-loc">Mumbai</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card reveal delay-1">
+                        <div>
+                            <div class="star-row">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"His gentle demeanor and ability to connect with children put even the most anxious kids at ease. Highly recommend."</p>
+                        </div>
+                        <div class="review-author">
+                            <span>Verified Parent</span>
+                            <span class="author-loc">Mumbai</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card reveal delay-2">
+                        <div>
+                            <div class="star-row">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"He is a family pediatrician — compassionate with kids and alleviates parents' anxiety like a true family member."</p>
+                        </div>
+                        <div class="review-author">
+                            <span>Verified Parent</span>
+                            <span class="author-loc">Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: CLINIC TIMINGS -->
+        <section class="timings-section section-padding" id="timings">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Clinic Timings</h2>
+                    <p>Consultations are open during morning and evening slots from Monday to Saturday.</p>
+                </div>
+
+                <div class="timings-wrapper reveal">
+                    <div class="timings-card">
+                        <table class="timings-table">
+                            <thead>
+                                <tr>
+                                    <th>Days</th>
+                                    <th>Timings</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="day-col">🗓️ Monday to Saturday (Morning)</td>
+                                    <td class="time-col">9:00 AM – 12:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td class="day-col">🗓️ Monday to Saturday (Evening)</td>
+                                    <td class="time-col">6:30 PM – 9:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td class="day-col">🗓️ Sunday</td>
+                                    <td class="time-col"><span class="closed-badge">Closed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="alert-box">
+                            <span class="icon">⚠️</span>
+                            <div>For urgent consultations, call <strong>077000 47155</strong> directly</div>
+                        </div>
+
+                        <div class="timings-actions">
+                            <a href="tel:07700047155" class="btn btn-primary">📞 Call to Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9: CONTACT + MAP -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Contact & Location</h2>
+                    <p>Get in touch or easily locate our clinic in Wadala East.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Column -->
+                    <div class="contact-info-area reveal">
+                        <div class="contact-details-list">
+                            <!-- Block 1 Address -->
+                            <div class="contact-block">
+                                <div class="contact-icon-frame">📍</div>
+                                <div class="contact-block-text">
+                                    <span class="contact-block-label">Address</span>
+                                    <p class="contact-block-val">Shop No. 19/A, A Wing, Ground Floor, Rajiv Gandhi SRA (Samar Heights), Shaikh Mistry Road, Kokri Agar, Naik Nagar, Wadala East, Antop Hill, Mumbai 400037</p>
+                                </div>
+                            </div>
+
+                            <!-- Block 2 Phone -->
+                            <div class="contact-block">
+                                <div class="contact-icon-frame">📞</div>
+                                <div class="contact-block-text">
+                                    <span class="contact-block-label">Phone Support</span>
+                                    <p class="contact-block-val"><a href="tel:07700047155">077000 47155</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-actions-row">
+                            <a href="https://wa.me/917700047155" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 4.9C17.1 3 14.6 2 12 2 6.8 2 2.6 6.2 2.6 11.4c0 1.7.4 3.3 1.3 4.7l-1.3 4.9 5-1.3c1.4.8 2.9 1.2 4.4 1.2 5.2 0 9.4-4.2 9.4-9.4 0-2.5-1-4.9-2.7-6.7zm-7 15.2c-1.4 0-2.8-.4-4-1.1l-.3-.2-3 1 .8-2.9-.2-.3c-.8-1.2-1.2-2.6-1.2-4.1 0-4.1 3.4-7.5 7.5-7.5 2 0 3.9.8 5.3 2.2 1.4 1.4 2.2 3.3 2.2 5.3-.1 4.1-3.5 7.5-7.6 7.5zm4.1-5.6c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.5.1-.2.3-.6.7-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.5-1-1.2-1.1-1.4-.1-.2 0-.3.1-.4.1-.1.2-.2.3-.4.1-.1.15-.2.2-.3.1-.2.05-.3 0-.4-.05-.1-.5-1.2-.7-1.6-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 2s.9 2.4 1 2.6c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1 0-.1-.2-.2-.4-.3z"/>
+                                </svg>
+                                Chat on WhatsApp
+                            </a>
+                            <a href="https://www.google.com/maps/place/Khushi+Sunshine+Clinic+(+Dr+Abnish+Kumar)/@19.0323503,72.8677319,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c95e936e0249:0x6469bb5658dd9c64!8m2!3d19.0323503!4d72.8677319!16s%2Fg%2F11pz7c3th8?entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                📍 View Location on Map
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Map iframe Column -->
+                    <div class="map-frame-wrapper reveal delay-1">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=19.0323503,72.8677319&z=16&output=embed" 
+                            title="Khushi Sunshine Clinic Location Map" 
+                            loading="lazy" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SECTION 10: FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="emoji">☀️</span>
+                        <span>Khushi Sunshine Clinic</span>
+                    </div>
+                    <p class="footer-tagline" style="font-weight: 600; font-style: italic; color: var(--primary); margin-top: -8px;">खुशी सनशाइन क्लिनिक</p>
+                    <p class="footer-tagline">Mumbai's trusted pediatrician and child specialist. Bringing a brighter, healthier future for newborns and children in Wadala and Antop Hill.</p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Dr. Abnish</a></li>
+                        <li><a href="#specialist">Our Services</a></li>
+                        <li><a href="#timings">Clinic Hours</a></li>
+                        <li><a href="#contact">Contact & Map</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact details -->
+                <div>
+                    <h4 class="footer-col-title">Contact</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <span class="icon">📍</span>
+                            <span>Shop No. 19/A, Samar Heights, Wadala East, Mumbai 400037</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <span class="icon">📞</span>
+                            <span><a href="tel:07700047155">077000 47155</a></span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <span class="icon">💬</span>
+                            <span><a href="https://wa.me/917700047155" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Copy -->
+            <div class="footer-bottom">
+                <p class="footer-copy-text">© 2025 Khushi Sunshine Clinic · Dr. Abnish Kumar · Wadala East, Mumbai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/917700047155" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 4.9C17.1 3 14.6 2 12 2 6.8 2 2.6 6.2 2.6 11.4c0 1.7.4 3.3 1.3 4.7l-1.3 4.9 5-1.3c1.4.8 2.9 1.2 4.4 1.2 5.2 0 9.4-4.2 9.4-9.4 0-2.5-1-4.9-2.7-6.7zm-7 15.2c-1.4 0-2.8-.4-4-1.1l-.3-.2-3 1 .8-2.9-.2-.3c-.8-1.2-1.2-2.6-1.2-4.1 0-4.1 3.4-7.5 7.5-7.5 2 0 3.9.8 5.3 2.2 1.4 1.4 2.2 3.3 2.2 5.3-.1 4.1-3.5 7.5-7.6 7.5zm4.1-5.6c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.5.1-.2.3-.6.7-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.5-1-1.2-1.1-1.4-.1-.2 0-.3.1-.4.1-.1.2-.2.3-.4.1-.1.15-.2.2-.3.1-.2.05-.3 0-.4-.05-.1-.5-1.2-.7-1.6-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 2s.9 2.4 1 2.6c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1 0-.1-.2-.2-.4-.3z"/>
+        </svg>
+    </a>
+
+    <!-- Vanilla Javascript Logic -->
+    <script>
+        // GOOGLE PLACES CONFIGURATION
+        const API_KEY = "YOUR_GOOGLE_MAPS_API_KEY"; // Replace with your real Google Maps API Key
+        const PLACE_ID = "ChIJSQJuk17J5zsRZJzdWFa7aWQ";
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Drawer Navigation Menu Toggle
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const mobileOnly = document.querySelector('.mobile-only');
+
+            if (mobileOnly && window.innerWidth <= 767) {
+                mobileOnly.style.display = 'block';
+            }
+
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('active');
+                navMenu.classList.toggle('open');
+            });
+
+            // Close mobile menu on clicking any navigation link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.classList.remove('active');
+                    navMenu.classList.remove('open');
+                });
+            });
+
+            // Close mobile menu when clicking outside of the drawer
+            document.addEventListener('click', (event) => {
+                const isClickInside = navMenu.contains(event.target) || navToggle.contains(event.target);
+                if (!isClickInside && navMenu.classList.contains('open')) {
+                    navToggle.classList.remove('active');
+                    navMenu.classList.remove('open');
+                }
+            });
+
+            // 2. Sticky Glassmorphism Header Scroll State
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // 3. Scroll Reveal Transition using Intersection Observer API
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealObserverOptions = {
+                root: null, // viewport
+                threshold: 0.1, // trigger when 10% visible
+                rootMargin: '0px 0px -40px 0px' // adjust timing
+            };
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // trigger animation only once
+                    }
+                });
+            }, revealObserverOptions);
+
+            revealElements.forEach(element => {
+                revealObserver.observe(element);
+            });
+
+            // 4. Scroll-Aware Navbar Active Link Highlighting
+            const sections = document.querySelectorAll('section[id], header[id]');
+            window.addEventListener('scroll', () => {
+                let current = '';
+                const scrollPosition = window.scrollY + 120; // offset for sticky navbar
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // 5. Load Google Places SDK and Photos
+            loadGooglePlacesPhotos();
+        });
+
+        // Photo Fetch Logic & Fallbacks
+        function loadGooglePlacesPhotos() {
+            if (!API_KEY || API_KEY === "YOUR_GOOGLE_MAPS_API_KEY" || API_KEY.trim() === "") {
+                console.log("Google Maps API Key is not set. Using warm fallback graphics.");
+                triggerFallbacks();
+                return;
+            }
+
+            // Dynamically load Google Maps Javascript API
+            const script = document.createElement('script');
+            script.src = `https://maps.googleapis.com/maps/api/js?key=${API_KEY}&libraries=places&callback=initPlacesService`;
+            script.async = true;
+            script.defer = true;
+            script.onerror = () => {
+                console.error("Failed to load Google Maps SDK. Using fallback visuals.");
+                triggerFallbacks();
+            };
+            document.head.appendChild(script);
+        }
+
+        window.initPlacesService = function() {
+            try {
+                // Initialize Places Service using a dummy div (no map display needed)
+                const dummyDiv = document.createElement('div');
+                const service = new google.maps.places.PlacesService(dummyDiv);
+                
+                service.getDetails({
+                    placeId: PLACE_ID,
+                    fields: ['name', 'photos', 'rating']
+                }, (place, status) => {
+                    if (status === google.maps.places.PlacesServiceStatus.OK && place && place.photos && place.photos.length > 0) {
+                        console.log("Successfully fetched Khushi Sunshine Clinic photos from Google Places API.");
+                        updateClinicImages(place.photos);
+                    } else {
+                        console.warn("Google Places API Details request failed or returned no photos. Status:", status);
+                        triggerFallbacks();
+                    }
+                });
+            } catch (err) {
+                console.error("Error initializing Google Places Service:", err);
+                triggerFallbacks();
+            }
+        };
+
+        function updateClinicImages(photos) {
+            // Update Doctor Photo with photo #1
+            if (photos.length > 0) {
+                const docImage = document.getElementById('doctor-api-image');
+                const docCardWrapper = document.getElementById('doctor-card-wrapper');
+                const docFallback = document.getElementById('doctor-fallback-card');
+                
+                if (docImage && docCardWrapper && docFallback) {
+                    // Fetch photo url
+                    const photoUrl = photos[0].getUrl({ maxWidth: 800, maxHeight: 800 });
+                    docImage.src = photoUrl;
+                    docCardWrapper.style.display = 'block';
+                    docFallback.style.display = 'none';
+                }
+            }
+
+            // Update Gallery Strip with first 3 photos
+            const galleryContainer = document.getElementById('gallery-strip-container');
+            if (galleryContainer) {
+                galleryContainer.innerHTML = ''; // Clear fallback card placeholders
+                
+                // Construct a 3-photo grid
+                for (let i = 0; i < 3; i++) {
+                    let photoUrl = '';
+                    let isAvailable = false;
+                    
+                    if (i < photos.length) {
+                        photoUrl = photos[i].getUrl({ maxWidth: 800, maxHeight: 600 });
+                        isAvailable = true;
+                    }
+
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = `gallery-item reveal ${i === 1 ? 'delay-1' : (i === 2 ? 'delay-2' : '')}`;
+                    
+                    if (isAvailable) {
+                        itemDiv.innerHTML = `
+                            <img src="${photoUrl}" alt="Khushi Sunshine Clinic Gallery Photo ${i+1}">
+                            ${i === 2 ? `<a href="https://maps.google.com/?cid=ChIJSQJuk17J5zsRZJzdWFa7aWQ" target="_blank" rel="noopener noreferrer" class="maps-overlay-badge">📍 View on Google Maps</a>` : ''}
+                        `;
+                    } else {
+                        // Fallback placeholder card if fewer than 3 photos are returned
+                        itemDiv.innerHTML = `
+                            <div class="gallery-placeholder">
+                                <span class="icon">☀️</span>
+                                <p>Khushi Sunshine Clinic</p>
+                                ${i === 2 ? `<a href="https://maps.google.com/?cid=ChIJSQJuk17J5zsRZJzdWFa7aWQ" target="_blank" rel="noopener noreferrer" class="maps-overlay-badge">📍 View on Google Maps</a>` : ''}
+                            </div>
+                        `;
+                    }
+                    galleryContainer.appendChild(itemDiv);
+                }
+            }
+        }
+
+        function triggerFallbacks() {
+            // Handled via default HTML layouts
+            console.log("Clinic is loading in fallback visual mode.");
+            // Doctor is shown as "AK" circle
+            // Gallery strip retains the 3 default yellow placeholder cards
+        }
+    </script>
+</body>
+</html>
